@@ -2394,6 +2394,50 @@
           "redbull_fiesta": 75912
         }
       }
+    },
+    {
+      "id": "car-1795878377707",
+      "name": "FXX K '14",
+      "class": "extreme",
+      "tuning": "13232",
+      "maxPoint": 1058,
+      "imageName": "FXXK14.png",
+      "records": {
+        "base": {
+          "tokyo_skytree_half": 82889,
+          "sicilia": 69091,
+          "indy_reverse": 83733,
+          "redbull_fiesta": 75859
+        },
+        "full": {
+          "tokyo_skytree_half": 77279,
+          "sicilia": 64994,
+          "indy_reverse": 77429,
+          "redbull_fiesta": 71716
+        }
+      }
+    },
+    {
+      "id": "car-1795878497165",
+      "name": "La Voiture Noire '19",
+      "class": "extreme",
+      "tuning": "13332",
+      "maxPoint": 1058,
+      "imageName": "LVN19.png",
+      "records": {
+        "base": {
+          "tokyo_skytree_half": 84314,
+          "sicilia": 70981,
+          "indy_reverse": 84049,
+          "redbull_fiesta": 76773
+        },
+        "full": {
+          "tokyo_skytree_half": 78988,
+          "sicilia": 65681,
+          "indy_reverse": 78625,
+          "redbull_fiesta": 72337
+        }
+      }
     }
   ]
 }
