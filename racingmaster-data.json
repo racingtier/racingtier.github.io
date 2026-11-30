@@ -2404,15 +2404,15 @@
       "imageName": "FXXK14.png",
       "records": {
         "base": {
-          "tokyo_skytree_half": 82889,
+          "tokyo_skytree_half": 81899,
           "sicilia": 69091,
-          "indy_reverse": 83733,
+          "indy_reverse": 82550,
           "redbull_fiesta": 75859
         },
         "full": {
-          "tokyo_skytree_half": 77279,
-          "sicilia": 64994,
-          "indy_reverse": 77429,
+          "tokyo_skytree_half": 76037,
+          "sicilia": 64685,
+          "indy_reverse": 76680,
           "redbull_fiesta": 71716
         }
       }
@@ -2426,15 +2426,15 @@
       "imageName": "LVN19.png",
       "records": {
         "base": {
-          "tokyo_skytree_half": 84314,
-          "sicilia": 70981,
+          "tokyo_skytree_half": 84213,
+          "sicilia": 70628,
           "indy_reverse": 84049,
-          "redbull_fiesta": 76773
+          "redbull_fiesta": 76172
         },
         "full": {
-          "tokyo_skytree_half": 78988,
-          "sicilia": 65681,
-          "indy_reverse": 78625,
+          "tokyo_skytree_half": 76951,
+          "sicilia": 64842,
+          "indy_reverse": 77369,
           "redbull_fiesta": 72337
         }
       }
