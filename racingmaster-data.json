@@ -12,10 +12,6 @@
     {
       "id": "indy_reverse",
       "name": "인디애나폴리스 클래식 서킷 리버스"
-    },
-    {
-      "id": "redbull_fiesta",
-      "name": "레드불 링 서킷 피에스타 서킷"
     }
   ],
   "cars": [
@@ -30,14 +26,12 @@
         "base": {
           "tokyo_skytree_half": 93995,
           "sicilia": 80386,
-          "indy_reverse": 95551,
-          "redbull_fiesta": 87821
+          "indy_reverse": 95551
         },
         "full": {
           "tokyo_skytree_half": 87957,
           "sicilia": 74640,
-          "indy_reverse": 89131,
-          "redbull_fiesta": 82211
+          "indy_reverse": 89131
         }
       }
     },
@@ -52,14 +46,12 @@
         "base": {
           "tokyo_skytree_half": 99918,
           "sicilia": 84904,
-          "indy_reverse": 101002,
-          "redbull_fiesta": 92771
+          "indy_reverse": 101002
         },
         "full": {
           "tokyo_skytree_half": 91532,
           "sicilia": 78518,
-          "indy_reverse": 93193,
-          "redbull_fiesta": 85986
+          "indy_reverse": 93193
         }
       }
     },
@@ -74,14 +66,12 @@
         "base": {
           "tokyo_skytree_half": 93274,
           "sicilia": 80801,
-          "indy_reverse": 95886,
-          "redbull_fiesta": 88812
+          "indy_reverse": 95886
         },
         "full": {
           "tokyo_skytree_half": 86932,
           "sicilia": 75166,
-          "indy_reverse": 89000,
-          "redbull_fiesta": 83821
+          "indy_reverse": 89000
         }
       }
     },
@@ -96,14 +86,12 @@
         "base": {
           "tokyo_skytree_half": 93975,
           "sicilia": 79004,
-          "indy_reverse": 94381,
-          "redbull_fiesta": 86701
+          "indy_reverse": 94381
         },
         "full": {
           "tokyo_skytree_half": 87453,
           "sicilia": 74587,
-          "indy_reverse": 88573,
-          "redbull_fiesta": 82458
+          "indy_reverse": 88573
         }
       }
     },
@@ -118,14 +106,12 @@
         "base": {
           "tokyo_skytree_half": 94923,
           "sicilia": 80587,
-          "indy_reverse": 97293,
-          "redbull_fiesta": 88738
+          "indy_reverse": 97293
         },
         "full": {
           "tokyo_skytree_half": 88391,
           "sicilia": 75794,
-          "indy_reverse": 89320,
-          "redbull_fiesta": 83197
+          "indy_reverse": 89320
         }
       }
     },
@@ -140,14 +126,12 @@
         "base": {
           "tokyo_skytree_half": 96432,
           "sicilia": 81791,
-          "indy_reverse": 96607,
-          "redbull_fiesta": 89358
+          "indy_reverse": 96607
         },
         "full": {
           "tokyo_skytree_half": 88644,
           "sicilia": 75933,
-          "indy_reverse": 90411,
-          "redbull_fiesta": 83789
+          "indy_reverse": 90411
         }
       }
     },
@@ -160,16 +144,14 @@
       "imageName": "S2000E09.png",
       "records": {
         "base": {
-          "tokyo_skytree_half": 97107,
-          "sicilia": 82137,
-          "indy_reverse": 96813,
-          "redbull_fiesta": 89457
+          "tokyo_skytree_half": 95279,
+          "sicilia": 81441,
+          "indy_reverse": 95877
         },
         "full": {
-          "tokyo_skytree_half": 89999,
-          "sicilia": 76349,
-          "indy_reverse": 90602,
-          "redbull_fiesta": 84619
+          "tokyo_skytree_half": 88036,
+          "sicilia": 74813,
+          "indy_reverse": 89333
         }
       }
     },
@@ -184,14 +166,12 @@
         "base": {
           "tokyo_skytree_half": 100661,
           "sicilia": 85775,
-          "indy_reverse": 101852,
-          "redbull_fiesta": 93457
+          "indy_reverse": 101852
         },
         "full": {
           "tokyo_skytree_half": 88959,
           "sicilia": 77289,
-          "indy_reverse": 90951,
-          "redbull_fiesta": 85120
+          "indy_reverse": 90951
         }
       }
     },
@@ -206,14 +186,12 @@
         "base": {
           "tokyo_skytree_half": 97625,
           "sicilia": 83680,
-          "indy_reverse": 100863,
-          "redbull_fiesta": 92622
+          "indy_reverse": 100863
         },
         "full": {
           "tokyo_skytree_half": 92006,
           "sicilia": 77238,
-          "indy_reverse": 92413,
-          "redbull_fiesta": 85977
+          "indy_reverse": 92413
         }
       }
     },
@@ -228,14 +206,12 @@
         "base": {
           "tokyo_skytree_half": 98924,
           "sicilia": 83709,
-          "indy_reverse": 100075,
-          "redbull_fiesta": 92615
+          "indy_reverse": 100075
         },
         "full": {
           "tokyo_skytree_half": 89256,
           "sicilia": 76685,
-          "indy_reverse": 90366,
-          "redbull_fiesta": 84885
+          "indy_reverse": 90366
         }
       }
     },
@@ -250,14 +226,12 @@
         "base": {
           "tokyo_skytree_half": 99171,
           "sicilia": 84297,
-          "indy_reverse": 99362,
-          "redbull_fiesta": 92203
+          "indy_reverse": 99362
         },
         "full": {
           "tokyo_skytree_half": 91730,
           "sicilia": 77139,
-          "indy_reverse": 92599,
-          "redbull_fiesta": 85643
+          "indy_reverse": 92599
         }
       }
     },
@@ -272,14 +246,12 @@
         "base": {
           "tokyo_skytree_half": 99570,
           "sicilia": 83738,
-          "indy_reverse": 99294,
-          "redbull_fiesta": 91135
+          "indy_reverse": 99294
         },
         "full": {
           "tokyo_skytree_half": 91939,
           "sicilia": 79271,
-          "indy_reverse": 93591,
-          "redbull_fiesta": 86046
+          "indy_reverse": 93591
         }
       }
     },
@@ -294,14 +266,12 @@
         "base": {
           "tokyo_skytree_half": 101501,
           "sicilia": 85803,
-          "indy_reverse": 101207,
-          "redbull_fiesta": 93037
+          "indy_reverse": 101207
         },
         "full": {
           "tokyo_skytree_half": 93396,
           "sicilia": 78494,
-          "indy_reverse": 93178,
-          "redbull_fiesta": 85522
+          "indy_reverse": 93178
         }
       }
     },
@@ -316,14 +286,12 @@
         "base": {
           "tokyo_skytree_half": 96684,
           "sicilia": 82471,
-          "indy_reverse": 98013,
-          "redbull_fiesta": 91098
+          "indy_reverse": 98013
         },
         "full": {
           "tokyo_skytree_half": 92387,
           "sicilia": 79271,
-          "indy_reverse": 93227,
-          "redbull_fiesta": 85929
+          "indy_reverse": 93227
         }
       }
     },
@@ -338,14 +306,12 @@
         "base": {
           "tokyo_skytree_half": 97108,
           "sicilia": 83638,
-          "indy_reverse": 99840,
-          "redbull_fiesta": 91526
+          "indy_reverse": 99840
         },
         "full": {
           "tokyo_skytree_half": 91259,
           "sicilia": 76963,
-          "indy_reverse": 91912,
-          "redbull_fiesta": 84830
+          "indy_reverse": 91912
         }
       }
     },
@@ -360,14 +326,12 @@
         "base": {
           "tokyo_skytree_half": 98870,
           "sicilia": 84552,
-          "indy_reverse": 100276,
-          "redbull_fiesta": 92420
+          "indy_reverse": 100276
         },
         "full": {
           "tokyo_skytree_half": 91176,
           "sicilia": 77759,
-          "indy_reverse": 91922,
-          "redbull_fiesta": 85818
+          "indy_reverse": 91922
         }
       }
     },
@@ -382,14 +346,12 @@
         "base": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         },
         "full": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         }
       }
     },
@@ -404,14 +366,12 @@
         "base": {
           "tokyo_skytree_half": 102380,
           "sicilia": 84945,
-          "indy_reverse": 101259,
-          "redbull_fiesta": 94048
+          "indy_reverse": 101259
         },
         "full": {
           "tokyo_skytree_half": 92913,
           "sicilia": 79018,
-          "indy_reverse": 94291,
-          "redbull_fiesta": 87235
+          "indy_reverse": 94291
         }
       }
     },
@@ -426,14 +386,12 @@
         "base": {
           "tokyo_skytree_half": 100925,
           "sicilia": 83787,
-          "indy_reverse": 99981,
-          "redbull_fiesta": 92375
+          "indy_reverse": 99981
         },
         "full": {
           "tokyo_skytree_half": 92203,
           "sicilia": 78691,
-          "indy_reverse": 92827,
-          "redbull_fiesta": 85623
+          "indy_reverse": 92827
         }
       }
     },
@@ -448,14 +406,12 @@
         "base": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         },
         "full": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         }
       }
     },
@@ -470,14 +426,12 @@
         "base": {
           "tokyo_skytree_half": 104307,
           "sicilia": 89385,
-          "indy_reverse": 104546,
-          "redbull_fiesta": 97135
+          "indy_reverse": 104546
         },
         "full": {
           "tokyo_skytree_half": 95844,
           "sicilia": 80362,
-          "indy_reverse": 96375,
-          "redbull_fiesta": 87607
+          "indy_reverse": 96375
         }
       }
     },
@@ -492,14 +446,12 @@
         "base": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         },
         "full": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         }
       }
     },
@@ -514,14 +466,12 @@
         "base": {
           "tokyo_skytree_half": 101669,
           "sicilia": 84736,
-          "indy_reverse": 103100,
-          "redbull_fiesta": 93250
+          "indy_reverse": 103100
         },
         "full": {
           "tokyo_skytree_half": 92701,
           "sicilia": 78606,
-          "indy_reverse": 94062,
-          "redbull_fiesta": 86554
+          "indy_reverse": 94062
         }
       }
     },
@@ -536,14 +486,12 @@
         "base": {
           "tokyo_skytree_half": 98958,
           "sicilia": 84105,
-          "indy_reverse": 99496,
-          "redbull_fiesta": 91385
+          "indy_reverse": 99496
         },
         "full": {
           "tokyo_skytree_half": 92688,
           "sicilia": 77801,
-          "indy_reverse": 92151,
-          "redbull_fiesta": 85952
+          "indy_reverse": 92151
         }
       }
     },
@@ -558,14 +506,12 @@
         "base": {
           "tokyo_skytree_half": 99754,
           "sicilia": 85619,
-          "indy_reverse": 103684,
-          "redbull_fiesta": 92965
+          "indy_reverse": 103684
         },
         "full": {
           "tokyo_skytree_half": 96800,
           "sicilia": 81857,
-          "indy_reverse": 95863,
-          "redbull_fiesta": 91678
+          "indy_reverse": 95863
         }
       }
     },
@@ -580,14 +526,12 @@
         "base": {
           "tokyo_skytree_half": 95793,
           "sicilia": 81860,
-          "indy_reverse": 98057,
-          "redbull_fiesta": 89939
+          "indy_reverse": 98057
         },
         "full": {
           "tokyo_skytree_half": 89738,
           "sicilia": 76357,
-          "indy_reverse": 90477,
-          "redbull_fiesta": 84802
+          "indy_reverse": 90477
         }
       }
     },
@@ -602,14 +546,12 @@
         "base": {
           "tokyo_skytree_half": 97596,
           "sicilia": 83555,
-          "indy_reverse": 99657,
-          "redbull_fiesta": 90474
+          "indy_reverse": 99657
         },
         "full": {
           "tokyo_skytree_half": 92064,
           "sicilia": 78141,
-          "indy_reverse": 92261,
-          "redbull_fiesta": 86035
+          "indy_reverse": 92261
         }
       }
     },
@@ -624,14 +566,12 @@
         "base": {
           "tokyo_skytree_half": 98202,
           "sicilia": 85412,
-          "indy_reverse": 99220,
-          "redbull_fiesta": 91990
+          "indy_reverse": 99220
         },
         "full": {
           "tokyo_skytree_half": 92038,
           "sicilia": 77522,
-          "indy_reverse": 92668,
-          "redbull_fiesta": 85159
+          "indy_reverse": 92668
         }
       }
     },
@@ -646,14 +586,12 @@
         "base": {
           "tokyo_skytree_half": 102301,
           "sicilia": 86255,
-          "indy_reverse": 103985,
-          "redbull_fiesta": 95526
+          "indy_reverse": 103985
         },
         "full": {
           "tokyo_skytree_half": 96280,
           "sicilia": 81203,
-          "indy_reverse": 96311,
-          "redbull_fiesta": 88239
+          "indy_reverse": 96311
         }
       }
     },
@@ -668,14 +606,12 @@
         "base": {
           "tokyo_skytree_half": 102544,
           "sicilia": 87277,
-          "indy_reverse": 104214,
-          "redbull_fiesta": 93667
+          "indy_reverse": 104214
         },
         "full": {
           "tokyo_skytree_half": 93944,
           "sicilia": 78772,
-          "indy_reverse": 94038,
-          "redbull_fiesta": 86202
+          "indy_reverse": 94038
         }
       }
     },
@@ -690,14 +626,12 @@
         "base": {
           "tokyo_skytree_half": 105224,
           "sicilia": 89722,
-          "indy_reverse": 106085,
-          "redbull_fiesta": 96231
+          "indy_reverse": 106085
         },
         "full": {
           "tokyo_skytree_half": 95768,
           "sicilia": 80533,
-          "indy_reverse": 97333,
-          "redbull_fiesta": 87326
+          "indy_reverse": 97333
         }
       }
     },
@@ -712,14 +646,12 @@
         "base": {
           "tokyo_skytree_half": 97304,
           "sicilia": 82452,
-          "indy_reverse": 99373,
-          "redbull_fiesta": 91281
+          "indy_reverse": 99373
         },
         "full": {
           "tokyo_skytree_half": 89157,
           "sicilia": 76501,
-          "indy_reverse": 89859,
-          "redbull_fiesta": 85301
+          "indy_reverse": 89859
         }
       }
     },
@@ -734,14 +666,12 @@
         "base": {
           "tokyo_skytree_half": 102455,
           "sicilia": 86128,
-          "indy_reverse": 103232,
-          "redbull_fiesta": 93938
+          "indy_reverse": 103232
         },
         "full": {
           "tokyo_skytree_half": 95392,
           "sicilia": 80510,
-          "indy_reverse": 95261,
-          "redbull_fiesta": 86922
+          "indy_reverse": 95261
         }
       }
     },
@@ -756,14 +686,12 @@
         "base": {
           "tokyo_skytree_half": 102069,
           "sicilia": 85338,
-          "indy_reverse": 101521,
-          "redbull_fiesta": 93788
+          "indy_reverse": 101521
         },
         "full": {
           "tokyo_skytree_half": 91871,
           "sicilia": 78024,
-          "indy_reverse": 93255,
-          "redbull_fiesta": 86244
+          "indy_reverse": 93255
         }
       }
     },
@@ -778,14 +706,12 @@
         "base": {
           "tokyo_skytree_half": 97202,
           "sicilia": 81223,
-          "indy_reverse": 95412,
-          "redbull_fiesta": 87113
+          "indy_reverse": 95412
         },
         "full": {
           "tokyo_skytree_half": 90054,
           "sicilia": 75637,
-          "indy_reverse": 89936,
-          "redbull_fiesta": 83161
+          "indy_reverse": 89936
         }
       }
     },
@@ -800,14 +726,12 @@
         "base": {
           "tokyo_skytree_half": 99398,
           "sicilia": 85259,
-          "indy_reverse": 100461,
-          "redbull_fiesta": 92718
+          "indy_reverse": 100461
         },
         "full": {
           "tokyo_skytree_half": 92110,
           "sicilia": 77824,
-          "indy_reverse": 92464,
-          "redbull_fiesta": 86265
+          "indy_reverse": 92464
         }
       }
     },
@@ -822,14 +746,12 @@
         "base": {
           "tokyo_skytree_half": 95135,
           "sicilia": 80335,
-          "indy_reverse": 96126,
-          "redbull_fiesta": 88201
+          "indy_reverse": 96126
         },
         "full": {
           "tokyo_skytree_half": 89020,
           "sicilia": 76378,
-          "indy_reverse": 89657,
-          "redbull_fiesta": 84220
+          "indy_reverse": 89657
         }
       }
     },
@@ -844,14 +766,12 @@
         "base": {
           "tokyo_skytree_half": 92659,
           "sicilia": 78007,
-          "indy_reverse": 92453,
-          "redbull_fiesta": 84636
+          "indy_reverse": 92453
         },
         "full": {
           "tokyo_skytree_half": 86191,
           "sicilia": 72868,
-          "indy_reverse": 87341,
-          "redbull_fiesta": 79200
+          "indy_reverse": 87341
         }
       }
     },
@@ -866,14 +786,12 @@
         "base": {
           "tokyo_skytree_half": 93795,
           "sicilia": 79083,
-          "indy_reverse": 94115,
-          "redbull_fiesta": 85968
+          "indy_reverse": 94115
         },
         "full": {
           "tokyo_skytree_half": 86768,
           "sicilia": 72641,
-          "indy_reverse": 86896,
-          "redbull_fiesta": 79323
+          "indy_reverse": 86896
         }
       }
     },
@@ -888,14 +806,12 @@
         "base": {
           "tokyo_skytree_half": 97201,
           "sicilia": 82611,
-          "indy_reverse": 99897,
-          "redbull_fiesta": 88752
+          "indy_reverse": 99897
         },
         "full": {
           "tokyo_skytree_half": 88901,
           "sicilia": 74587,
-          "indy_reverse": 89633,
-          "redbull_fiesta": 80876
+          "indy_reverse": 89633
         }
       }
     },
@@ -910,14 +826,12 @@
         "base": {
           "tokyo_skytree_half": 98977,
           "sicilia": 82902,
-          "indy_reverse": 98410,
-          "redbull_fiesta": 89784
+          "indy_reverse": 98410
         },
         "full": {
           "tokyo_skytree_half": 89293,
           "sicilia": 76382,
-          "indy_reverse": 90338,
-          "redbull_fiesta": 82935
+          "indy_reverse": 90338
         }
       }
     },
@@ -932,14 +846,12 @@
         "base": {
           "tokyo_skytree_half": 87438,
           "sicilia": 73838,
-          "indy_reverse": 88196,
-          "redbull_fiesta": 81929
+          "indy_reverse": 88196
         },
         "full": {
           "tokyo_skytree_half": 81654,
           "sicilia": 69395,
-          "indy_reverse": 82569,
-          "redbull_fiesta": 76571
+          "indy_reverse": 82569
         }
       }
     },
@@ -954,14 +866,12 @@
         "base": {
           "tokyo_skytree_half": 95429,
           "sicilia": 79492,
-          "indy_reverse": 95606,
-          "redbull_fiesta": 87776
+          "indy_reverse": 95606
         },
         "full": {
           "tokyo_skytree_half": 87696,
           "sicilia": 73801,
-          "indy_reverse": 88021,
-          "redbull_fiesta": 80921
+          "indy_reverse": 88021
         }
       }
     },
@@ -976,14 +886,12 @@
         "base": {
           "tokyo_skytree_half": 95785,
           "sicilia": 81439,
-          "indy_reverse": 97553,
-          "redbull_fiesta": 88368
+          "indy_reverse": 97553
         },
         "full": {
           "tokyo_skytree_half": 89135,
           "sicilia": 74735,
-          "indy_reverse": 90020,
-          "redbull_fiesta": 82524
+          "indy_reverse": 90020
         }
       }
     },
@@ -998,14 +906,12 @@
         "base": {
           "tokyo_skytree_half": 93118,
           "sicilia": 78623,
-          "indy_reverse": 93820,
-          "redbull_fiesta": 85028
+          "indy_reverse": 93820
         },
         "full": {
           "tokyo_skytree_half": 86416,
           "sicilia": 72840,
-          "indy_reverse": 86080,
-          "redbull_fiesta": 79463
+          "indy_reverse": 86080
         }
       }
     },
@@ -1020,14 +926,12 @@
         "base": {
           "tokyo_skytree_half": 89457,
           "sicilia": 75527,
-          "indy_reverse": 89992,
-          "redbull_fiesta": 82709
+          "indy_reverse": 89992
         },
         "full": {
           "tokyo_skytree_half": 81333,
           "sicilia": 69116,
-          "indy_reverse": 82275,
-          "redbull_fiesta": 76894
+          "indy_reverse": 82275
         }
       }
     },
@@ -1042,14 +946,12 @@
         "base": {
           "tokyo_skytree_half": 94515,
           "sicilia": 80099,
-          "indy_reverse": 98772,
-          "redbull_fiesta": 86361
+          "indy_reverse": 98772
         },
         "full": {
           "tokyo_skytree_half": 84964,
           "sicilia": 72141,
-          "indy_reverse": 85608,
-          "redbull_fiesta": 78275
+          "indy_reverse": 85608
         }
       }
     },
@@ -1064,14 +966,12 @@
         "base": {
           "tokyo_skytree_half": 90641,
           "sicilia": 76613,
-          "indy_reverse": 90271,
-          "redbull_fiesta": 83354
+          "indy_reverse": 90271
         },
         "full": {
           "tokyo_skytree_half": 83798,
           "sicilia": 70989,
-          "indy_reverse": 84303,
-          "redbull_fiesta": 77648
+          "indy_reverse": 84303
         }
       }
     },
@@ -1086,14 +986,12 @@
         "base": {
           "tokyo_skytree_half": 99159,
           "sicilia": 82845,
-          "indy_reverse": 97736,
-          "redbull_fiesta": 88909
+          "indy_reverse": 97736
         },
         "full": {
           "tokyo_skytree_half": 90869,
           "sicilia": 75553,
-          "indy_reverse": 90247,
-          "redbull_fiesta": 81755
+          "indy_reverse": 90247
         }
       }
     },
@@ -1108,14 +1006,12 @@
         "base": {
           "tokyo_skytree_half": 88929,
           "sicilia": 74918,
-          "indy_reverse": 89904,
-          "redbull_fiesta": 80702
+          "indy_reverse": 89904
         },
         "full": {
           "tokyo_skytree_half": 82520,
           "sicilia": 69935,
-          "indy_reverse": 83029,
-          "redbull_fiesta": 76429
+          "indy_reverse": 83029
         }
       }
     },
@@ -1130,14 +1026,12 @@
         "base": {
           "tokyo_skytree_half": 95366,
           "sicilia": 80452,
-          "indy_reverse": 96653,
-          "redbull_fiesta": 87243
+          "indy_reverse": 96653
         },
         "full": {
           "tokyo_skytree_half": 85560,
           "sicilia": 73019,
-          "indy_reverse": 86730,
-          "redbull_fiesta": 80590
+          "indy_reverse": 86730
         }
       }
     },
@@ -1152,14 +1046,12 @@
         "base": {
           "tokyo_skytree_half": 96133,
           "sicilia": 78972,
-          "indy_reverse": 94849,
-          "redbull_fiesta": 86860
+          "indy_reverse": 94849
         },
         "full": {
           "tokyo_skytree_half": 88482,
           "sicilia": 74083,
-          "indy_reverse": 88179,
-          "redbull_fiesta": 80115
+          "indy_reverse": 88179
         }
       }
     },
@@ -1174,14 +1066,12 @@
         "base": {
           "tokyo_skytree_half": 93258,
           "sicilia": 76694,
-          "indy_reverse": 91841,
-          "redbull_fiesta": 83806
+          "indy_reverse": 91841
         },
         "full": {
           "tokyo_skytree_half": 87090,
           "sicilia": 72584,
-          "indy_reverse": 86634,
-          "redbull_fiesta": 78904
+          "indy_reverse": 86634
         }
       }
     },
@@ -1196,14 +1086,12 @@
         "base": {
           "tokyo_skytree_half": 88104,
           "sicilia": 74430,
-          "indy_reverse": 88285,
-          "redbull_fiesta": 81721
+          "indy_reverse": 88285
         },
         "full": {
           "tokyo_skytree_half": 82434,
           "sicilia": 70235,
-          "indy_reverse": 82886,
-          "redbull_fiesta": 76985
+          "indy_reverse": 81670
         }
       }
     },
@@ -1218,14 +1106,12 @@
         "base": {
           "tokyo_skytree_half": 90268,
           "sicilia": 75933,
-          "indy_reverse": 91552,
-          "redbull_fiesta": 83819
+          "indy_reverse": 91552
         },
         "full": {
           "tokyo_skytree_half": 82270,
           "sicilia": 69998,
-          "indy_reverse": 82753,
-          "redbull_fiesta": 77348
+          "indy_reverse": 82753
         }
       }
     },
@@ -1240,14 +1126,12 @@
         "base": {
           "tokyo_skytree_half": 87143,
           "sicilia": 72450,
-          "indy_reverse": 86674,
-          "redbull_fiesta": 80433
+          "indy_reverse": 86674
         },
         "full": {
           "tokyo_skytree_half": 82400,
           "sicilia": 68635,
-          "indy_reverse": 82325,
-          "redbull_fiesta": 75452
+          "indy_reverse": 82325
         }
       }
     },
@@ -1262,14 +1146,12 @@
         "base": {
           "tokyo_skytree_half": 93084,
           "sicilia": 79201,
-          "indy_reverse": 95612,
-          "redbull_fiesta": 87090
+          "indy_reverse": 95612
         },
         "full": {
           "tokyo_skytree_half": 88571,
           "sicilia": 74401,
-          "indy_reverse": 88981,
-          "redbull_fiesta": 80163
+          "indy_reverse": 88981
         }
       }
     },
@@ -1284,14 +1166,12 @@
         "base": {
           "tokyo_skytree_half": 95583,
           "sicilia": 80681,
-          "indy_reverse": 95567,
-          "redbull_fiesta": 86114
+          "indy_reverse": 95567
         },
         "full": {
           "tokyo_skytree_half": 88634,
           "sicilia": 73918,
-          "indy_reverse": 87487,
-          "redbull_fiesta": 80409
+          "indy_reverse": 87487
         }
       }
     },
@@ -1306,14 +1186,12 @@
         "base": {
           "tokyo_skytree_half": 91920,
           "sicilia": 76698,
-          "indy_reverse": 92128,
-          "redbull_fiesta": 84636
+          "indy_reverse": 92128
         },
         "full": {
           "tokyo_skytree_half": 85404,
           "sicilia": 71574,
-          "indy_reverse": 85985,
-          "redbull_fiesta": 78400
+          "indy_reverse": 85985
         }
       }
     },
@@ -1328,14 +1206,12 @@
         "base": {
           "tokyo_skytree_half": 92985,
           "sicilia": 78612,
-          "indy_reverse": 94424,
-          "redbull_fiesta": 85041
+          "indy_reverse": 94424
         },
         "full": {
           "tokyo_skytree_half": 86099,
           "sicilia": 72120,
-          "indy_reverse": 86218,
-          "redbull_fiesta": 79380
+          "indy_reverse": 86218
         }
       }
     },
@@ -1350,14 +1226,12 @@
         "base": {
           "tokyo_skytree_half": 98027,
           "sicilia": 82386,
-          "indy_reverse": 96354,
-          "redbull_fiesta": 87921
+          "indy_reverse": 96354
         },
         "full": {
           "tokyo_skytree_half": 89432,
           "sicilia": 76026,
-          "indy_reverse": 89786,
-          "redbull_fiesta": 80786
+          "indy_reverse": 89786
         }
       }
     },
@@ -1372,14 +1246,12 @@
         "base": {
           "tokyo_skytree_half": 91716,
           "sicilia": 78210,
-          "indy_reverse": 92288,
-          "redbull_fiesta": 86302
+          "indy_reverse": 92288
         },
         "full": {
           "tokyo_skytree_half": 85388,
           "sicilia": 73111,
-          "indy_reverse": 87349,
-          "redbull_fiesta": 80924
+          "indy_reverse": 87349
         }
       }
     },
@@ -1394,14 +1266,12 @@
         "base": {
           "tokyo_skytree_half": 101318,
           "sicilia": 83716,
-          "indy_reverse": 99075,
-          "redbull_fiesta": 90804
+          "indy_reverse": 99075
         },
         "full": {
           "tokyo_skytree_half": 89111,
           "sicilia": 74404,
-          "indy_reverse": 89068,
-          "redbull_fiesta": 81042
+          "indy_reverse": 89068
         }
       }
     },
@@ -1416,14 +1286,12 @@
         "base": {
           "tokyo_skytree_half": 94033,
           "sicilia": 79025,
-          "indy_reverse": 93041,
-          "redbull_fiesta": 86786
+          "indy_reverse": 93041
         },
         "full": {
           "tokyo_skytree_half": 86935,
           "sicilia": 72968,
-          "indy_reverse": 86702,
-          "redbull_fiesta": 79267
+          "indy_reverse": 86702
         }
       }
     },
@@ -1438,14 +1306,12 @@
         "base": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         },
         "full": {
           "tokyo_skytree_half": 120000,
           "sicilia": 120000,
-          "indy_reverse": 120000,
-          "redbull_fiesta": 120000
+          "indy_reverse": 120000
         }
       }
     },
@@ -1460,14 +1326,12 @@
         "base": {
           "tokyo_skytree_half": 91172,
           "sicilia": 77776,
-          "indy_reverse": 91507,
-          "redbull_fiesta": 84842
+          "indy_reverse": 91507
         },
         "full": {
           "tokyo_skytree_half": 85468,
           "sicilia": 71961,
-          "indy_reverse": 86417,
-          "redbull_fiesta": 79463
+          "indy_reverse": 86417
         }
       }
     },
@@ -1482,14 +1346,12 @@
         "base": {
           "tokyo_skytree_half": 95762,
           "sicilia": 78925,
-          "indy_reverse": 95652,
-          "redbull_fiesta": 86199
+          "indy_reverse": 95652
         },
         "full": {
           "tokyo_skytree_half": 86019,
           "sicilia": 72884,
-          "indy_reverse": 85732,
-          "redbull_fiesta": 79102
+          "indy_reverse": 85732
         }
       }
     },
@@ -1504,14 +1366,12 @@
         "base": {
           "tokyo_skytree_half": 93818,
           "sicilia": 79171,
-          "indy_reverse": 92352,
-          "redbull_fiesta": 84968
+          "indy_reverse": 92352
         },
         "full": {
           "tokyo_skytree_half": 86339,
           "sicilia": 72801,
-          "indy_reverse": 86606,
-          "redbull_fiesta": 78406
+          "indy_reverse": 86606
         }
       }
     },
@@ -1526,14 +1386,12 @@
         "base": {
           "tokyo_skytree_half": 90104,
           "sicilia": 74217,
-          "indy_reverse": 89358,
-          "redbull_fiesta": 80667
+          "indy_reverse": 89358
         },
         "full": {
           "tokyo_skytree_half": 83318,
           "sicilia": 69583,
-          "indy_reverse": 82530,
-          "redbull_fiesta": 75038
+          "indy_reverse": 82530
         }
       }
     },
@@ -1548,14 +1406,12 @@
         "base": {
           "tokyo_skytree_half": 89506,
           "sicilia": 73653,
-          "indy_reverse": 89081,
-          "redbull_fiesta": 80374
+          "indy_reverse": 89081
         },
         "full": {
           "tokyo_skytree_half": 83915,
           "sicilia": 69652,
-          "indy_reverse": 82933,
-          "redbull_fiesta": 75153
+          "indy_reverse": 82933
         }
       }
     },
@@ -1570,14 +1426,12 @@
         "base": {
           "tokyo_skytree_half": 86990,
           "sicilia": 72158,
-          "indy_reverse": 87238,
-          "redbull_fiesta": 76568
+          "indy_reverse": 87238
         },
         "full": {
           "tokyo_skytree_half": 82159,
           "sicilia": 68401,
-          "indy_reverse": 82268,
-          "redbull_fiesta": 73491
+          "indy_reverse": 82268
         }
       }
     },
@@ -1592,14 +1446,12 @@
         "base": {
           "tokyo_skytree_half": 88113,
           "sicilia": 72543,
-          "indy_reverse": 87860,
-          "redbull_fiesta": 78376
+          "indy_reverse": 87860
         },
         "full": {
           "tokyo_skytree_half": 84080,
           "sicilia": 69571,
-          "indy_reverse": 83744,
-          "redbull_fiesta": 74695
+          "indy_reverse": 83744
         }
       }
     },
@@ -1614,14 +1466,12 @@
         "base": {
           "tokyo_skytree_half": 88437,
           "sicilia": 73977,
-          "indy_reverse": 88185,
-          "redbull_fiesta": 79211
+          "indy_reverse": 88185
         },
         "full": {
           "tokyo_skytree_half": 81933,
           "sicilia": 68811,
-          "indy_reverse": 81934,
-          "redbull_fiesta": 73992
+          "indy_reverse": 81934
         }
       }
     },
@@ -1636,14 +1486,12 @@
         "base": {
           "tokyo_skytree_half": 85776,
           "sicilia": 71327,
-          "indy_reverse": 85501,
-          "redbull_fiesta": 77166
+          "indy_reverse": 85501
         },
         "full": {
           "tokyo_skytree_half": 79355,
           "sicilia": 66350,
-          "indy_reverse": 79761,
-          "redbull_fiesta": 72553
+          "indy_reverse": 79761
         }
       }
     },
@@ -1658,14 +1506,12 @@
         "base": {
           "tokyo_skytree_half": 92827,
           "sicilia": 77470,
-          "indy_reverse": 90560,
-          "redbull_fiesta": 84001
+          "indy_reverse": 90560
         },
         "full": {
           "tokyo_skytree_half": 85201,
           "sicilia": 71700,
-          "indy_reverse": 85553,
-          "redbull_fiesta": 78087
+          "indy_reverse": 85553
         }
       }
     },
@@ -1680,14 +1526,12 @@
         "base": {
           "tokyo_skytree_half": 91608,
           "sicilia": 77463,
-          "indy_reverse": 90831,
-          "redbull_fiesta": 83055
+          "indy_reverse": 90831
         },
         "full": {
           "tokyo_skytree_half": 85487,
           "sicilia": 70919,
-          "indy_reverse": 84054,
-          "redbull_fiesta": 77370
+          "indy_reverse": 84054
         }
       }
     },
@@ -1702,14 +1546,12 @@
         "base": {
           "tokyo_skytree_half": 88521,
           "sicilia": 75036,
-          "indy_reverse": 90198,
-          "redbull_fiesta": 80651
+          "indy_reverse": 90198
         },
         "full": {
           "tokyo_skytree_half": 83812,
           "sicilia": 70270,
-          "indy_reverse": 83687,
-          "redbull_fiesta": 76038
+          "indy_reverse": 83687
         }
       }
     },
@@ -1724,14 +1566,12 @@
         "base": {
           "tokyo_skytree_half": 93819,
           "sicilia": 79517,
-          "indy_reverse": 93833,
-          "redbull_fiesta": 83725
+          "indy_reverse": 93833
         },
         "full": {
           "tokyo_skytree_half": 86800,
           "sicilia": 72343,
-          "indy_reverse": 86368,
-          "redbull_fiesta": 77904
+          "indy_reverse": 86368
         }
       }
     },
@@ -1746,14 +1586,12 @@
         "base": {
           "tokyo_skytree_half": 86533,
           "sicilia": 73038,
-          "indy_reverse": 86027,
-          "redbull_fiesta": 78657
+          "indy_reverse": 86027
         },
         "full": {
           "tokyo_skytree_half": 81444,
           "sicilia": 67950,
-          "indy_reverse": 81822,
-          "redbull_fiesta": 74619
+          "indy_reverse": 81822
         }
       }
     },
@@ -1768,14 +1606,12 @@
         "base": {
           "tokyo_skytree_half": 83878,
           "sicilia": 70371,
-          "indy_reverse": 83491,
-          "redbull_fiesta": 76024
+          "indy_reverse": 83491
         },
         "full": {
           "tokyo_skytree_half": 78397,
           "sicilia": 65589,
-          "indy_reverse": 78319,
-          "redbull_fiesta": 71112
+          "indy_reverse": 78319
         }
       }
     },
@@ -1790,14 +1626,12 @@
         "base": {
           "tokyo_skytree_half": 86835,
           "sicilia": 71807,
-          "indy_reverse": 85643,
-          "redbull_fiesta": 77202
+          "indy_reverse": 85643
         },
         "full": {
           "tokyo_skytree_half": 81406,
           "sicilia": 67694,
-          "indy_reverse": 80903,
-          "redbull_fiesta": 72987
+          "indy_reverse": 80903
         }
       }
     },
@@ -1812,14 +1646,12 @@
         "base": {
           "tokyo_skytree_half": 93961,
           "sicilia": 78179,
-          "indy_reverse": 91802,
-          "redbull_fiesta": 83851
+          "indy_reverse": 91802
         },
         "full": {
           "tokyo_skytree_half": 83415,
           "sicilia": 70664,
-          "indy_reverse": 84233,
-          "redbull_fiesta": 76973
+          "indy_reverse": 84233
         }
       }
     },
@@ -1834,14 +1666,12 @@
         "base": {
           "tokyo_skytree_half": 85512,
           "sicilia": 71920,
-          "indy_reverse": 85085,
-          "redbull_fiesta": 78188
+          "indy_reverse": 85085
         },
         "full": {
           "tokyo_skytree_half": 81040,
           "sicilia": 67302,
-          "indy_reverse": 80535,
-          "redbull_fiesta": 73201
+          "indy_reverse": 80535
         }
       }
     },
@@ -1856,14 +1686,12 @@
         "base": {
           "tokyo_skytree_half": 87252,
           "sicilia": 72725,
-          "indy_reverse": 85841,
-          "redbull_fiesta": 79438
+          "indy_reverse": 85841
         },
         "full": {
           "tokyo_skytree_half": 81603,
           "sicilia": 67705,
-          "indy_reverse": 80869,
-          "redbull_fiesta": 73422
+          "indy_reverse": 80869
         }
       }
     },
@@ -1878,14 +1706,12 @@
         "base": {
           "tokyo_skytree_half": 88649,
           "sicilia": 73940,
-          "indy_reverse": 88334,
-          "redbull_fiesta": 80313
+          "indy_reverse": 88334
         },
         "full": {
           "tokyo_skytree_half": 81901,
           "sicilia": 69418,
-          "indy_reverse": 82813,
-          "redbull_fiesta": 75622
+          "indy_reverse": 82813
         }
       }
     },
@@ -1900,14 +1726,12 @@
         "base": {
           "tokyo_skytree_half": 93553,
           "sicilia": 77203,
-          "indy_reverse": 90691,
-          "redbull_fiesta": 83497
+          "indy_reverse": 90691
         },
         "full": {
           "tokyo_skytree_half": 86846,
           "sicilia": 72569,
-          "indy_reverse": 86536,
-          "redbull_fiesta": 79010
+          "indy_reverse": 86536
         }
       }
     },
@@ -1922,14 +1746,12 @@
         "base": {
           "tokyo_skytree_half": 85969,
           "sicilia": 71332,
-          "indy_reverse": 85836,
-          "redbull_fiesta": 77582
+          "indy_reverse": 85836
         },
         "full": {
           "tokyo_skytree_half": 79572,
           "sicilia": 66948,
-          "indy_reverse": 79836,
-          "redbull_fiesta": 72835
+          "indy_reverse": 79836
         }
       }
     },
@@ -1944,14 +1766,12 @@
         "base": {
           "tokyo_skytree_half": 89485,
           "sicilia": 76238,
-          "indy_reverse": 88819,
-          "redbull_fiesta": 82023
+          "indy_reverse": 88819
         },
         "full": {
           "tokyo_skytree_half": 81593,
           "sicilia": 69625,
-          "indy_reverse": 82011,
-          "redbull_fiesta": 74634
+          "indy_reverse": 82011
         }
       }
     },
@@ -1966,14 +1786,12 @@
         "base": {
           "tokyo_skytree_half": 91135,
           "sicilia": 76515,
-          "indy_reverse": 90470,
-          "redbull_fiesta": 83004
+          "indy_reverse": 90470
         },
         "full": {
           "tokyo_skytree_half": 84201,
           "sicilia": 70569,
-          "indy_reverse": 83722,
-          "redbull_fiesta": 76608
+          "indy_reverse": 83722
         }
       }
     },
@@ -1988,14 +1806,12 @@
         "base": {
           "tokyo_skytree_half": 89551,
           "sicilia": 73875,
-          "indy_reverse": 90376,
-          "redbull_fiesta": 80507
+          "indy_reverse": 90376
         },
         "full": {
           "tokyo_skytree_half": 84149,
           "sicilia": 70223,
-          "indy_reverse": 82985,
-          "redbull_fiesta": 76422
+          "indy_reverse": 82985
         }
       }
     },
@@ -2010,14 +1826,12 @@
         "base": {
           "tokyo_skytree_half": 85231,
           "sicilia": 70091,
-          "indy_reverse": 84950,
-          "redbull_fiesta": 77901
+          "indy_reverse": 84950
         },
         "full": {
           "tokyo_skytree_half": 80471,
           "sicilia": 66890,
-          "indy_reverse": 79924,
-          "redbull_fiesta": 73073
+          "indy_reverse": 79924
         }
       }
     },
@@ -2032,14 +1846,12 @@
         "base": {
           "tokyo_skytree_half": 87835,
           "sicilia": 72769,
-          "indy_reverse": 88552,
-          "redbull_fiesta": 78185
+          "indy_reverse": 88552
         },
         "full": {
           "tokyo_skytree_half": 80710,
           "sicilia": 67402,
-          "indy_reverse": 80968,
-          "redbull_fiesta": 73769
+          "indy_reverse": 80968
         }
       }
     },
@@ -2054,14 +1866,12 @@
         "base": {
           "tokyo_skytree_half": 86684,
           "sicilia": 73455,
-          "indy_reverse": 87677,
-          "redbull_fiesta": 79235
+          "indy_reverse": 87677
         },
         "full": {
           "tokyo_skytree_half": 81984,
           "sicilia": 68267,
-          "indy_reverse": 81352,
-          "redbull_fiesta": 74385
+          "indy_reverse": 81352
         }
       }
     },
@@ -2076,14 +1886,12 @@
         "base": {
           "tokyo_skytree_half": 94192,
           "sicilia": 79747,
-          "indy_reverse": 95516,
-          "redbull_fiesta": 87736
+          "indy_reverse": 95516
         },
         "full": {
           "tokyo_skytree_half": 86964,
           "sicilia": 74127,
-          "indy_reverse": 87804,
-          "redbull_fiesta": 81840
+          "indy_reverse": 87804
         }
       }
     },
@@ -2098,14 +1906,12 @@
         "base": {
           "tokyo_skytree_half": 89972,
           "sicilia": 75572,
-          "indy_reverse": 90840,
-          "redbull_fiesta": 83012
+          "indy_reverse": 90840
         },
         "full": {
           "tokyo_skytree_half": 83701,
           "sicilia": 70425,
-          "indy_reverse": 84151,
-          "redbull_fiesta": 77900
+          "indy_reverse": 84151
         }
       }
     },
@@ -2120,14 +1926,12 @@
         "base": {
           "tokyo_skytree_half": 94400,
           "sicilia": 80156,
-          "indy_reverse": 93860,
-          "redbull_fiesta": 86772
+          "indy_reverse": 93860
         },
         "full": {
           "tokyo_skytree_half": 86539,
           "sicilia": 73433,
-          "indy_reverse": 87505,
-          "redbull_fiesta": 80219
+          "indy_reverse": 87505
         }
       }
     },
@@ -2142,14 +1946,12 @@
         "base": {
           "tokyo_skytree_half": 96953,
           "sicilia": 81322,
-          "indy_reverse": 95865,
-          "redbull_fiesta": 88736
+          "indy_reverse": 95865
         },
         "full": {
           "tokyo_skytree_half": 90073,
           "sicilia": 74620,
-          "indy_reverse": 89019,
-          "redbull_fiesta": 80705
+          "indy_reverse": 89019
         }
       }
     },
@@ -2164,14 +1966,12 @@
         "base": {
           "tokyo_skytree_half": 83860,
           "sicilia": 69736,
-          "indy_reverse": 83557,
-          "redbull_fiesta": 76113
+          "indy_reverse": 83557
         },
         "full": {
           "tokyo_skytree_half": 77581,
           "sicilia": 65369,
-          "indy_reverse": 77850,
-          "redbull_fiesta": 71551
+          "indy_reverse": 77850
         }
       }
     },
@@ -2186,14 +1986,12 @@
         "base": {
           "tokyo_skytree_half": 88443,
           "sicilia": 72460,
-          "indy_reverse": 86303,
-          "redbull_fiesta": 76456
+          "indy_reverse": 86303
         },
         "full": {
           "tokyo_skytree_half": 80434,
           "sicilia": 66427,
-          "indy_reverse": 79414,
-          "redbull_fiesta": 71515
+          "indy_reverse": 79414
         }
       }
     },
@@ -2208,14 +2006,12 @@
         "base": {
           "tokyo_skytree_half": 88641,
           "sicilia": 74402,
-          "indy_reverse": 89813,
-          "redbull_fiesta": 81520
+          "indy_reverse": 89813
         },
         "full": {
           "tokyo_skytree_half": 82956,
           "sicilia": 69923,
-          "indy_reverse": 82406,
-          "redbull_fiesta": 76206
+          "indy_reverse": 82406
         }
       }
     },
@@ -2230,14 +2026,12 @@
         "base": {
           "tokyo_skytree_half": 86891,
           "sicilia": 74751,
-          "indy_reverse": 88392,
-          "redbull_fiesta": 81324
+          "indy_reverse": 88392
         },
         "full": {
           "tokyo_skytree_half": 81382,
           "sicilia": 69354,
-          "indy_reverse": 82484,
-          "redbull_fiesta": 76828
+          "indy_reverse": 82484
         }
       }
     },
@@ -2252,14 +2046,12 @@
         "base": {
           "tokyo_skytree_half": 85326,
           "sicilia": 71168,
-          "indy_reverse": 85234,
-          "redbull_fiesta": 77440
+          "indy_reverse": 85234
         },
         "full": {
           "tokyo_skytree_half": 78820,
           "sicilia": 65290,
-          "indy_reverse": 78630,
-          "redbull_fiesta": 71449
+          "indy_reverse": 78630
         }
       }
     },
@@ -2274,14 +2066,12 @@
         "base": {
           "tokyo_skytree_half": 84956,
           "sicilia": 71122,
-          "indy_reverse": 85109,
-          "redbull_fiesta": 78312
+          "indy_reverse": 85109
         },
         "full": {
           "tokyo_skytree_half": 78191,
           "sicilia": 65578,
-          "indy_reverse": 77814,
-          "redbull_fiesta": 72447
+          "indy_reverse": 77814
         }
       }
     },
@@ -2296,14 +2086,12 @@
         "base": {
           "tokyo_skytree_half": 85668,
           "sicilia": 72751,
-          "indy_reverse": 85943,
-          "redbull_fiesta": 81941
+          "indy_reverse": 85943
         },
         "full": {
           "tokyo_skytree_half": 79615,
           "sicilia": 68209,
-          "indy_reverse": 80743,
-          "redbull_fiesta": 75900
+          "indy_reverse": 80743
         }
       }
     },
@@ -2318,14 +2106,12 @@
         "base": {
           "tokyo_skytree_half": 99048,
           "sicilia": 82005,
-          "indy_reverse": 96637,
-          "redbull_fiesta": 91658
+          "indy_reverse": 96637
         },
         "full": {
           "tokyo_skytree_half": 87836,
           "sicilia": 75676,
-          "indy_reverse": 88680,
-          "redbull_fiesta": 83701
+          "indy_reverse": 88680
         }
       }
     },
@@ -2340,14 +2126,12 @@
         "base": {
           "tokyo_skytree_half": 92813,
           "sicilia": 78535,
-          "indy_reverse": 92250,
-          "redbull_fiesta": 84653
+          "indy_reverse": 92250
         },
         "full": {
           "tokyo_skytree_half": 85643,
           "sicilia": 71278,
-          "indy_reverse": 85137,
-          "redbull_fiesta": 78569
+          "indy_reverse": 85137
         }
       }
     },
@@ -2362,14 +2146,12 @@
         "base": {
           "tokyo_skytree_half": 96877,
           "sicilia": 81228,
-          "indy_reverse": 95565,
-          "redbull_fiesta": 88583
+          "indy_reverse": 95565
         },
         "full": {
           "tokyo_skytree_half": 87585,
           "sicilia": 73536,
-          "indy_reverse": 88033,
-          "redbull_fiesta": 81779
+          "indy_reverse": 88033
         }
       }
     },
@@ -2384,14 +2166,12 @@
         "base": {
           "tokyo_skytree_half": 87931,
           "sicilia": 74320,
-          "indy_reverse": 89290,
-          "redbull_fiesta": 81122
+          "indy_reverse": 89290
         },
         "full": {
           "tokyo_skytree_half": 81638,
           "sicilia": 69170,
-          "indy_reverse": 82206,
-          "redbull_fiesta": 75912
+          "indy_reverse": 82206
         }
       }
     },
@@ -2404,16 +2184,14 @@
       "imageName": "FXXK14.png",
       "records": {
         "base": {
-          "tokyo_skytree_half": 81899,
-          "sicilia": 69091,
-          "indy_reverse": 82550,
-          "redbull_fiesta": 75859
+          "tokyo_skytree_half": 81854,
+          "sicilia": 68876,
+          "indy_reverse": 82156
         },
         "full": {
-          "tokyo_skytree_half": 76037,
-          "sicilia": 64685,
-          "indy_reverse": 76680,
-          "redbull_fiesta": 71716
+          "tokyo_skytree_half": 75794,
+          "sicilia": 64494,
+          "indy_reverse": 76680
         }
       }
     },
@@ -2426,16 +2204,34 @@
       "imageName": "LVN19.png",
       "records": {
         "base": {
-          "tokyo_skytree_half": 84213,
-          "sicilia": 70628,
-          "indy_reverse": 84049,
-          "redbull_fiesta": 76172
+          "tokyo_skytree_half": 83650,
+          "sicilia": 70272,
+          "indy_reverse": 83774
         },
         "full": {
-          "tokyo_skytree_half": 76951,
+          "tokyo_skytree_half": 76731,
           "sicilia": 64842,
-          "indy_reverse": 77369,
-          "redbull_fiesta": 72337
+          "indy_reverse": 77369
+        }
+      }
+    },
+    {
+      "id": "car-1797302260720",
+      "name": "M6 GT3 '19",
+      "class": "performance",
+      "tuning": "21232",
+      "maxPoint": 923,
+      "imageName": "M6GT319.png",
+      "records": {
+        "base": {
+          "tokyo_skytree_half": 89383,
+          "sicilia": 77614,
+          "indy_reverse": 92721
+        },
+        "full": {
+          "tokyo_skytree_half": 85040,
+          "sicilia": 72718,
+          "indy_reverse": 86523
         }
       }
     }

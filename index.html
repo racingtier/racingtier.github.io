@@ -190,7 +190,7 @@
 
     .metric-strip {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 6px;
       margin-bottom: 30px;
     }
@@ -383,7 +383,7 @@
 
     .block-tracks {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 6px;
       flex: 1;
       min-width: 0;
@@ -573,7 +573,7 @@
         border-bottom: 1px solid var(--line-strong);
       }
       .block-tracks {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 4px;
       }
       .track-cell { padding: 2px 4px; }
@@ -650,7 +650,7 @@
         font-size: 11px;
       }
 
-      .metric-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+      .metric-strip { grid-template-columns: minmax(0, 1fr); gap: 5px; }
       .track-name { font-size: 8.5px; }
       
       .floating-btn {
@@ -821,6 +821,7 @@
         const response = await fetch("racingmaster-data.json", { cache: "no-store" });
         if (!response.ok) throw new Error("data file missing");
         state.data = await response.json();
+        state.data.tracks = state.data.tracks.filter((track) => track.id !== "redbull_fiesta");
       } catch {
         state.data = { tracks: [], cars: [] };
         els.cardList.innerHTML = `<div class="empty">racingmaster-data.json 파일을 같은 폴더에 올려주세요.</div>`;
