@@ -192,7 +192,8 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 6px;
-      margin-bottom: 30px;
+      width: min(100%, 750px);
+      margin: 0 auto 30px;
     }
 
     .metric {
@@ -650,7 +651,39 @@
         font-size: 11px;
       }
 
-      .metric-strip { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+      .metric-strip {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 4px;
+        margin-bottom: 14px;
+      }
+      .metric {
+        min-width: 0;
+        gap: 6px;
+        padding: 3px 6px;
+      }
+      .metric-map { width: 22px; }
+      .metric-body {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) max-content minmax(0, 1.2fr);
+        align-items: center;
+        gap: 8px;
+      }
+      .metric-body span.track-label {
+        min-width: 0;
+        font-size: 10px;
+        line-height: 1.2;
+      }
+      .metric-body strong {
+        font-size: 13px;
+        line-height: 1.2;
+        white-space: nowrap;
+      }
+      .metric-body span.track-car {
+        min-width: 0;
+        font-size: 10.5px;
+        line-height: 1.2;
+      }
       .track-name { font-size: 8.5px; }
       
       .floating-btn {
@@ -994,9 +1027,9 @@
               <img src="${mapImgSrc}" alt="${escapeHtml(trackNames.full)}">
             </div>
             <div class="metric-body">
-              <span class="track-label">${escapeHtml(trackNames.full)}</span>
+              <span class="track-label" title="${escapeHtml(trackNames.full)}">${escapeHtml(trackNames.full)}</span>
               <strong>${state.breakthrough === "efficiency" ? formatPercent(best[track.id]) : formatTime(best[track.id])}</strong>
-              <span class="track-car">${bestCar ? escapeHtml(bestCar.name) : ""}</span>
+              <span class="track-car" title="${bestCar ? escapeHtml(bestCar.name) : ""}">${bestCar ? escapeHtml(bestCar.name) : ""}</span>
             </div>
           </article>
         `;
